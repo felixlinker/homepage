@@ -83,6 +83,7 @@ See the [publication](#pub-cyclic) for more details.
 
 * {{< anchor id="pub-decdns" >}} Linker F., Huang Y., Basin D., Duan H. **Declarative DNS -- Resolving Recursive Resolution**. Preprint. 2026. ([preprint](https://arxiv.org/abs/2611.11689)|[GitHub](https://github.com/felixlinker/decdns))
 
+  Presented at [IETF UFMRG](https://youtu.be/0IGyCGou1tk?si=bZiZyRAGOLecihA_&t=117)
 * {{< anchor id="pub-securedrop" >}} Berra G., Linker F., Maier L., Myers C., Paterson K., Shane R., Veitch S. **The SecureDrop Protocol: End-to-End Encrypted Whistleblowing for All**. Conference on Computer and Communications Security (CCS). 2026. ([full version](https://eprint.iacr.org/2026/1484)|[publisher version](https://dl.acm.org/doi/10.1145/3830454.3832616))
 
   Presented at [Real World Crypto 2026](https://youtu.be/E6tHeIxWSlA?si=Ld9xBAzaVPX5RHAM) and [IETF UFMRG](https://youtu.be/i0lVleC87G0?si=pYPrnEufD619MMIo&t=2034)
